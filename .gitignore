@@ -1,0 +1,24 @@
+# Python virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Node / Vite frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Local runtime SQLite database & user-uploaded CSVs
+data/agropredict.db
+data/agropredict.db-*
+data/raw/uploaded_dataset.csv
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log

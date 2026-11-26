@@ -1,0 +1,172 @@
+{
+  "inspection": {
+    "source": "Hugging Face: v8shanth/india-crop-yield-prediction (train + test parquet)",
+    "raw_rows": 21750,
+    "cleaned_rows": 21750,
+    "raw_columns": [
+      "Year",
+      "State",
+      "Crop",
+      "Season",
+      "Area",
+      "Production",
+      "Annual_Rainfall",
+      "Fertilizer",
+      "Pesticide",
+      "Yield"
+    ],
+    "dtypes": {
+      "Year": "int64",
+      "State": "object",
+      "Crop": "object",
+      "Season": "object",
+      "Area": "float64",
+      "Production": "float64",
+      "Annual_Rainfall": "float64",
+      "Fertilizer": "float64",
+      "Pesticide": "float64",
+      "Yield": "float64"
+    },
+    "missing_values_before_cleaning": {
+      "Year": 0,
+      "State": 0,
+      "Crop": 0,
+      "Season": 0,
+      "Area": 0,
+      "Production": 0,
+      "Annual_Rainfall": 0,
+      "Fertilizer": 0,
+      "Pesticide": 0,
+      "Yield": 0
+    },
+    "duplicates_removed": 0,
+    "excluded_leakage_columns": [
+      "Production"
+    ],
+    "active_features": [
+      "State",
+      "Crop",
+      "Season",
+      "Year",
+      "Area",
+      "Annual_Rainfall",
+      "Fertilizer",
+      "Pesticide"
+    ],
+    "categorical_features": [
+      "State",
+      "Crop",
+      "Season"
+    ],
+    "numeric_features": [
+      "Year",
+      "Area",
+      "Annual_Rainfall",
+      "Fertilizer",
+      "Pesticide"
+    ],
+    "missing_optional_features": [
+      "Temperature",
+      "Soil_pH",
+      "Nitrogen",
+      "Phosphorus",
+      "Potassium"
+    ],
+    "outlier_inspection_iqr": {
+      "Year": {
+        "count": 0,
+        "percentage": 0.0,
+        "lower_bound": 1986.0,
+        "upper_bound": 2042.0
+      },
+      "Area": {
+        "count": 3508,
+        "percentage": 16.13,
+        "lower_bound": -128081.2038,
+        "upper_bound": 217490.0063
+      },
+      "Annual_Rainfall": {
+        "count": 1792,
+        "percentage": 8.24,
+        "lower_bound": -132.35,
+        "upper_bound": 2691.25
+      },
+      "Fertilizer": {
+        "count": 3435,
+        "percentage": 15.79,
+        "lower_bound": -11368079.3662,
+        "upper_bound": 19283918.8438
+      },
+      "Pesticide": {
+        "count": 3424,
+        "percentage": 15.74,
+        "lower_bound": -21874.305,
+        "upper_bound": 37344.455
+      },
+      "Yield": {
+        "count": 3642,
+        "percentage": 16.74,
+        "lower_bound": -2.6705,
+        "upper_bound": 6.1623
+      }
+    },
+    "numeric_summary": {
+      "Year": {
+        "min": 2000.0,
+        "median": 2014.0,
+        "mean": 2013.5885,
+        "max": 2026.0,
+        "std": 7.8745
+      },
+      "Area": {
+        "min": 0.5,
+        "median": 10870.0,
+        "mean": 188170.203,
+        "max": 10216517.0,
+        "std": 629605.9575
+      },
+      "Annual_Rainfall": {
+        "min": 121.0,
+        "median": 1217.7,
+        "mean": 1416.3667,
+        "max": 6258.8,
+        "std": 800.3072
+      },
+      "Fertilizer": {
+        "min": 54.17,
+        "median": 860571.625,
+        "mean": 21562899.6796,
+        "max": 1754788960.0,
+        "std": 86662171.8142
+      },
+      "Pesticide": {
+        "min": 0.09,
+        "median": 2015.33,
+        "mean": 41656.5896,
+        "max": 3780111.29,
+        "std": 170333.6335
+      },
+      "Yield": {
+        "min": 0.0,
+        "median": 1.1055,
+        "mean": 95.2613,
+        "max": 21105.0,
+        "std": 971.9571
+      }
+    },
+    "coconut_scale_note": "Note: 'Coconut' has a mean yield of 8,903.0 (recorded in nuts/hectare in Indian DES statistics), compared to 5.26 tonnes/hectare across all other crops."
+  },
+  "correlations_with_yield": {
+    "Year": 0.0012,
+    "Area": 0.0023,
+    "Annual_Rainfall": 0.0164,
+    "Fertilizer": 0.0066,
+    "Pesticide": 0.0063
+  },
+  "generated_plots": [
+    "data/processed/plots/top_crops_yield.png",
+    "data/processed/plots/correlation_heatmap.png",
+    "data/processed/plots/seasonal_yield_boxplot.png",
+    "data/processed/plots/historical_staples_trend.png"
+  ]
+}
