@@ -22,3 +22,4 @@ data/raw/uploaded_dataset.csv
 .DS_Store
 Thumbs.db
 *.log
+*.zip

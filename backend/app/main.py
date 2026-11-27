@@ -1,10 +1,27 @@
 """Main FastAPI application for AgroPredict AI."""
 
+import os
+import sys
+from pathlib import Path
 from contextlib import asynccontextmanager
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
+
+# ---------------------------------------------------------------------------
+# sys.path shim — ensures `backend.app.*` and `backend.ml.*` imports resolve
+# correctly both when running locally (project root on sys.path already) and
+# when deployed on Vercel (service root = backend/, so we add its parent).
+# ---------------------------------------------------------------------------
+_HERE = Path(__file__).resolve().parent          # backend/app/
+_BACKEND_DIR = _HERE.parent                      # backend/
+_PROJECT_ROOT = _BACKEND_DIR.parent              # repo root
+
+for _p in (_PROJECT_ROOT, _BACKEND_DIR):
+    _s = str(_p)
+    if _s not in sys.path:
+        sys.path.insert(0, _s)
 
 from backend.app.config import BASE_DIR
 from backend.app.database import Base, engine
@@ -30,12 +47,7 @@ app = FastAPI(
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=[
-        "http://localhost:5173",
-        "http://127.0.0.1:5173",
-        "http://localhost:4173",
-        "http://127.0.0.1:4173",
-    ],
+    allow_origins=os.environ.get("ALLOWED_ORIGINS", "*").split(","),
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
