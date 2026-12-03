@@ -1,0 +1,261 @@
+{
+  "model_name": "crop_yield_predictor",
+  "best_algorithm": "Random Forest Regressor",
+  "version": "2.0.0",
+  "trained_at": "2026-11-28T14:52:05.967887+00:00",
+  "dataset": "v8shanth/india-crop-yield-prediction",
+  "train_samples": 13920,
+  "val_samples": 3480,
+  "test_samples": 4350,
+  "features": {
+    "categorical": [
+      "State",
+      "Crop",
+      "Season"
+    ],
+    "numerical": [
+      "Year",
+      "Area",
+      "Annual_Rainfall",
+      "Fertilizer",
+      "Pesticide"
+    ]
+  },
+  "allowed_values": {
+    "State": [
+      "Andhra Pradesh",
+      "Arunachal Pradesh",
+      "Assam",
+      "Bihar",
+      "Chhattisgarh",
+      "Delhi",
+      "Goa",
+      "Gujarat",
+      "Haryana",
+      "Himachal Pradesh",
+      "Jammu and Kashmir",
+      "Jharkhand",
+      "Karnataka",
+      "Kerala",
+      "Madhya Pradesh",
+      "Maharashtra",
+      "Manipur",
+      "Meghalaya",
+      "Mizoram",
+      "Nagaland",
+      "Odisha",
+      "Puducherry",
+      "Punjab",
+      "Rajasthan",
+      "Sikkim",
+      "Tamil Nadu",
+      "Telangana",
+      "Tripura",
+      "Uttar Pradesh",
+      "Uttarakhand",
+      "West Bengal"
+    ],
+    "Crop": [
+      "Arecanut",
+      "Arhar/Tur",
+      "Bajra",
+      "Banana",
+      "Barley",
+      "Black pepper",
+      "Cardamom",
+      "Cashewnut",
+      "Castor seed",
+      "Coconut",
+      "Coriander",
+      "Cotton(lint)",
+      "Cowpea(Lobia)",
+      "Dry chillies",
+      "Garlic",
+      "Ginger",
+      "Gram",
+      "Grapes",
+      "Groundnut",
+      "Guar seed",
+      "Horse-gram",
+      "Jowar",
+      "Jute",
+      "Khesari",
+      "Lentil",
+      "Linseed",
+      "Maize",
+      "Mango",
+      "Masoor",
+      "Mesta",
+      "Moong",
+      "Moong(Green Gram)",
+      "Moth",
+      "Mustard",
+      "Niger seed",
+      "Oilseeds total",
+      "Onion",
+      "Other  Rabi pulses",
+      "Other Cereals",
+      "Other Kharif pulses",
+      "Other Summer Pulses",
+      "Peas & beans (Pulses)",
+      "Potato",
+      "Ragi",
+      "Rapeseed &Mustard",
+      "Rice",
+      "Rubber",
+      "Safflower",
+      "Sannhamp",
+      "Sesamum",
+      "Small millets",
+      "Soyabean",
+      "Sugarcane",
+      "Sunflower",
+      "Sweet potato",
+      "Tapioca",
+      "Tobacco",
+      "Tomato",
+      "Turmeric",
+      "Urad",
+      "Wheat",
+      "other oilseeds"
+    ],
+    "Season": [
+      "Autumn",
+      "Kharif",
+      "Rabi",
+      "Summer",
+      "Whole Year",
+      "Winter"
+    ]
+  },
+  "evaluation_results": [
+    {
+      "algorithm": "Linear Regression",
+      "validation": {
+        "mae": 64.8018,
+        "mse": 141472.9097,
+        "rmse": 376.1288,
+        "r2": 0.864
+      },
+      "test": {
+        "mae": 67.3489,
+        "mse": 152133.4483,
+        "rmse": 390.0429,
+        "r2": 0.829
+      }
+    },
+    {
+      "algorithm": "Decision Tree Regressor",
+      "validation": {
+        "mae": 13.7857,
+        "mse": 28855.9865,
+        "rmse": 169.8705,
+        "r2": 0.9723
+      },
+      "test": {
+        "mae": 10.2688,
+        "mse": 15857.7203,
+        "rmse": 125.9274,
+        "r2": 0.9822
+      }
+    },
+    {
+      "algorithm": "Random Forest Regressor",
+      "validation": {
+        "mae": 12.0739,
+        "mse": 25649.2402,
+        "rmse": 160.1538,
+        "r2": 0.9753
+      },
+      "test": {
+        "mae": 8.4785,
+        "mse": 10893.2952,
+        "rmse": 104.3709,
+        "r2": 0.9878
+      }
+    }
+  ],
+  "feature_importances": [
+    {
+      "feature": "Crop_Coconut",
+      "importance": 0.835328
+    },
+    {
+      "feature": "Annual_Rainfall",
+      "importance": 0.043323
+    },
+    {
+      "feature": "Fertilizer",
+      "importance": 0.02632
+    },
+    {
+      "feature": "Pesticide",
+      "importance": 0.023047
+    },
+    {
+      "feature": "Area",
+      "importance": 0.020729
+    },
+    {
+      "feature": "State_Karnataka",
+      "importance": 0.012838
+    },
+    {
+      "feature": "Year",
+      "importance": 0.011834
+    },
+    {
+      "feature": "State_Chhattisgarh",
+      "importance": 0.009749
+    },
+    {
+      "feature": "State_Assam",
+      "importance": 0.008361
+    },
+    {
+      "feature": "State_Telangana",
+      "importance": 0.002391
+    },
+    {
+      "feature": "State_Goa",
+      "importance": 0.002223
+    },
+    {
+      "feature": "State_Andhra Pradesh",
+      "importance": 0.001759
+    },
+    {
+      "feature": "State_West Bengal",
+      "importance": 0.00152
+    },
+    {
+      "feature": "State_Tamil Nadu",
+      "importance": 0.000245
+    },
+    {
+      "feature": "State_Puducherry",
+      "importance": 0.000124
+    },
+    {
+      "feature": "Crop_Sugarcane",
+      "importance": 9.7e-05
+    },
+    {
+      "feature": "State_Kerala",
+      "importance": 4.6e-05
+    },
+    {
+      "feature": "State_Delhi",
+      "importance": 2.6e-05
+    },
+    {
+      "feature": "Crop_Banana",
+      "importance": 1.4e-05
+    },
+    {
+      "feature": "Crop_Potato",
+      "importance": 8e-06
+    }
+  ],
+  "artifact_path": "ml\\models\\yield\\best_yield_pipeline.joblib"
+}

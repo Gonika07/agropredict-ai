@@ -1,0 +1,47 @@
+[
+  {
+    "algorithm": "Linear Regression",
+    "validation": {
+      "mae": 64.8018,
+      "mse": 141472.9097,
+      "rmse": 376.1288,
+      "r2": 0.864
+    },
+    "test": {
+      "mae": 67.3489,
+      "mse": 152133.4483,
+      "rmse": 390.0429,
+      "r2": 0.829
+    }
+  },
+  {
+    "algorithm": "Decision Tree Regressor",
+    "validation": {
+      "mae": 13.7857,
+      "mse": 28855.9865,
+      "rmse": 169.8705,
+      "r2": 0.9723
+    },
+    "test": {
+      "mae": 10.2688,
+      "mse": 15857.7203,
+      "rmse": 125.9274,
+      "r2": 0.9822
+    }
+  },
+  {
+    "algorithm": "Random Forest Regressor",
+    "validation": {
+      "mae": 12.0739,
+      "mse": 25649.2402,
+      "rmse": 160.1538,
+      "r2": 0.9753
+    },
+    "test": {
+      "mae": 8.4785,
+      "mse": 10893.2952,
+      "rmse": 104.3709,
+      "r2": 0.9878
+    }
+  }
+]

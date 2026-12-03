@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+.env
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+*.local
+npm-debug.log*
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# ML Artifacts & Large Data (tracked selectively or stored externally)
+ml/data/raw/*.csv
+ml/data/raw/*.parquet
+ml/data/processed/*.csv
+ml/data/processed/*.parquet
+ml/models/**/*.joblib
+ml/models/**/*.pkl
+ml/models/**/*.pt
+ml/models/**/*.pth
+uploads/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

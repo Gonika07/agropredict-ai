@@ -1,25 +1,46 @@
-# Python virtual environments & caches
-.venv/
-venv/
+# Python
 __pycache__/
 *.py[cod]
 *$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+.env
+*.egg-info/
+dist/
+build/
 .pytest_cache/
+.coverage
+htmlcov/
 
-# Node / Vite frontend
-frontend/node_modules/
+# Node / Frontend
+node_modules/
 frontend/dist/
-frontend/.vite/
+frontend/.env
+frontend/.env.local
+*.local
+npm-debug.log*
 
-# Local runtime SQLite database & user-uploaded CSVs
-data/agropredict.db
-data/agropredict.db-*
-data/raw/uploaded_dataset.csv
+# Databases
+*.db
+*.sqlite
+*.sqlite3
 
-# IDE & OS files
+# ML Artifacts & Large Data (tracked selectively or stored externally)
+ml/data/raw/*.csv
+ml/data/raw/*.parquet
+ml/data/processed/*.csv
+ml/data/processed/*.parquet
+ml/models/**/*.joblib
+ml/models/**/*.pkl
+ml/models/**/*.pt
+ml/models/**/*.pth
+uploads/
+
+# IDE & OS
 .vscode/
 .idea/
 .DS_Store
 Thumbs.db
-*.log
-*.zip
